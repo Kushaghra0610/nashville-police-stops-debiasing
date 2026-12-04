@@ -134,12 +134,3 @@ Post-processing methods leave the model's scores unchanged, so their AUC and rac
    groups, summary = evaluate(y_test, flag_test, score_test, race_test, model_name="LightGBM")
    plot_group_metrics(groups, model_name="LightGBM")
    ```
-
-## Future Work
-
-- Test removing or coarsening precinct and exact location, which can act as stand-ins for race.
-- Use a time-based split (train on earlier years, test on later years).
-- Combine methods, e.g. reweighing plus group thresholds on the same model.
-- Extend the metrics to Asian/Pacific Islander and other drivers.
-- Study outcome-based labels (e.g. contraband found), since past searches reflect officer decisions.
-- Add bootstrap confidence intervals for every fairness metric.
